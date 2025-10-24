@@ -1,0 +1,28 @@
+{
+  "name": "mockup-generator",
+  "version": "1.0.0",
+  "description": "Create realistic mockups with warping, wrinkles, swirl effects, shine, and more using Sharp",
+  "main": "mockup-generator.js",
+  "scripts": {
+    "start": "node example-usage.js",
+    "demo": "node demo.js",
+    "test": "node demo.js"
+  },
+  "keywords": [
+    "mockup",
+    "image",
+    "sharp",
+    "warping",
+    "effects",
+    "psd",
+    "template"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "sharp": "^0.33.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
