@@ -1,25 +1,35 @@
 {
-  "name": "mockup-generator",
+  "name": "ollama-chat-app",
   "version": "1.0.0",
-  "description": "Create realistic mockups with warping, wrinkles, swirl effects, shine, and more using Sharp",
-  "main": "mockup-generator.js",
+  "description": "AI-powered chat app using Ollama with real-time streaming and multiple model support",
+  "main": "server.js",
   "scripts": {
-    "start": "node example-usage.js",
+    "start": "node server.js",
+    "chat": "node server.js",
+    "mockup": "node example-usage.js",
     "demo": "node demo.js",
     "test": "node demo.js"
   },
   "keywords": [
+    "ollama",
+    "ai",
+    "chat",
+    "chatbot",
+    "llm",
+    "llama2",
+    "mistral",
+    "streaming",
+    "real-time",
     "mockup",
     "image",
-    "sharp",
-    "warping",
-    "effects",
-    "psd",
-    "template"
+    "sharp"
   ],
   "author": "",
   "license": "MIT",
   "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "ollama": "^0.6.3",
     "sharp": "^0.33.0"
   },
   "engines": {
